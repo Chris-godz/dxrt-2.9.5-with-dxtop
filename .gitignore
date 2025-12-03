@@ -1,0 +1,9 @@
+build/
+build_x86_64/
+bin/
+*.o
+*.so
+*.a
+__pycache__/
+.vscode/
+.DS_Store
